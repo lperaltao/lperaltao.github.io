@@ -22,3 +22,6 @@ footer .social-links a:hover{color:white;text-decoration-color:var(--palette-acc
 .tags span{background:var(--soft);color:var(--muted);border:1px solid var(--line)}
 .profile-headline{color:var(--ink)}
 @media(max-width:680px){footer{width:100%;padding:32px 16px}}
+
+/* Retratos proporcionados por Luis: encuadre completo 4:5. */
+.portrait,.about-photo{height:auto;max-height:none;aspect-ratio:4/5;align-self:start}.portrait picture,.about-photo picture{display:block;width:100%;height:100%}.portrait picture img,.about-photo picture img{display:block;width:100%;height:100%;max-height:none;object-fit:contain;object-position:center}
